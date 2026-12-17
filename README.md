@@ -595,18 +595,18 @@ are the first two errata.
 
 | Item      | Value                  |
 |:----------|:-----------------------|
-| R version | 4.6.2                  |
+| R version | 4.6.1                  |
 | Platform  | aarch64-apple-darwin23 |
-| Date run  | 2026-11-12             |
+| Date run  | 2026-12-16             |
 
-| Package  | Version |
-|:---------|:--------|
-| estimatr | 2.0.1   |
-| rsample  | 1.3.2   |
-| dplyr    | 1.2.1   |
-| tidyr    | 1.3.2   |
-| purrr    | 1.2.2   |
-| readr    | 2.2.0   |
-| here     | 1.0.2   |
+| Package  | Version    |
+|:---------|:-----------|
+| estimatr | 2.0.1.9000 |
+| rsample  | 1.3.2      |
+| dplyr    | 1.2.1      |
+| tidyr    | 1.3.2      |
+| purrr    | 1.2.2      |
+| readr    | 2.2.0      |
+| here     | 1.0.2      |
 
 Package versions used for the run behind this report.
